@@ -1,0 +1,5 @@
+model,actual_peak_days,predicted_peak_days,true_positive,false_positive,false_negative,true_negative,peak_precision_pct,peak_recall_pct
+ARIMA,34,0,0,0,34,58,,0
+LSTM,34,18,15,3,19,55,83.3333333333,44.1176470588
+SARIMA,34,22,17,5,17,53,77.2727272727,50
+Seasonal Naive,34,23,16,7,18,51,69.5652173913,47.0588235294

@@ -1,0 +1,8 @@
+day_of_week,total_days,high_demand_days,high_demand_rate_pct
+Monday,182,0,0.000000
+Tuesday,183,3,1.639344
+Wednesday,183,1,0.546448
+Thursday,183,4,2.185792
+Friday,182,15,8.241758
+Saturday,182,62,34.065934
+Sunday,182,44,24.175824

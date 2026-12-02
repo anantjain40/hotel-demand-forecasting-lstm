@@ -1,0 +1,263 @@
+{
+    "dataset_sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "selection_lock_sha256": "69962799fbb0aec2f6d39af002f0133f0178e270083813719764fdc923b7982a",
+    "reason": "Earlier model development cells were accidentally rerun.",
+    "original_prediction_files_unchanged": true,
+    "original_selection_lock_preserved": true,
+    "original_json_bytes_restored": false,
+    "recovered_reports": {
+        "arima_validation_report.json": {
+            "original_sha256": "aad5c2cdea3ca8a64534e8de81e395ea66ad9bb7448f2fbc75730d65d0c3c425",
+            "accepted_sha256": "30a20ccb70e2671b19057959c9b0810b88fec58d07092d6cdcd68c06f02c18a8",
+            "configuration_verified": true,
+            "metrics_verified": true
+        },
+        "sarima_validation_report.json": {
+            "original_sha256": "7a0d2cb497ffa87a98fd4984b4bf53f5003bacafb1b94836f7a518dc935e91af",
+            "accepted_sha256": "97340c162628bb02ee666cc34a77cc04bcda8f53839fa762c5b59bc41e739150",
+            "configuration_verified": true,
+            "metrics_verified": true
+        },
+        "lstm_validation_report.json": {
+            "original_sha256": "ad8019fee5f0b952c3945894be9b9e393facaf42535f8ab7bccdf55353ca6ff8",
+            "accepted_sha256": "0cea5718229d4d61bc7fb6a7b981ba71ad29289ef58f3b27e1bf54b04e6da051",
+            "configuration_verified": true,
+            "metrics_verified": true
+        }
+    },
+    "metric_reconciliation": [
+        {
+            "model": "ARIMA",
+            "metric": "actual_total",
+            "calculated": 8372.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "predicted_total",
+            "calculated": 8901.788399674197,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "mae",
+            "calculated": 15.955153563197827,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "mse",
+            "calculated": 369.88977713948526,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "rmse",
+            "calculated": 19.232518741430756,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "mape_pct",
+            "calculated": 19.145489964559385,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "mape_coverage_pct",
+            "calculated": 100.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "wape_pct",
+            "calculated": 17.533135783733876,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "bias",
+            "calculated": 5.7585695616760875,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "monthly_total_mae",
+            "calculated": 219.25586645526667,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "ARIMA",
+            "metric": "monthly_total_rmse",
+            "calculated": 248.036310510985,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "actual_total",
+            "calculated": 8372.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "predicted_total",
+            "calculated": 9078.724751809297,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "mae",
+            "calculated": 11.772798738920653,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "mse",
+            "calculated": 218.23516919938768,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "rmse",
+            "calculated": 14.772784747615722,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "mape_pct",
+            "calculated": 14.17925993686502,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "mape_coverage_pct",
+            "calculated": 100.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "wape_pct",
+            "calculated": 12.937141471341377,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "bias",
+            "calculated": 7.681790780535868,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "monthly_total_mae",
+            "calculated": 241.8850816111,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "SARIMA",
+            "metric": "monthly_total_rmse",
+            "calculated": 295.4198285951616,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "actual_total",
+            "calculated": 8372.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "predicted_total",
+            "calculated": 9334.9130352704,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "mae",
+            "calculated": 15.187003771854346,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "mse",
+            "calculated": 329.22965352963746,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "rmse",
+            "calculated": 18.144686647325642,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "mape_pct",
+            "calculated": 18.6702637795795,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "mape_coverage_pct",
+            "calculated": 100.0,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "wape_pct",
+            "calculated": 16.689015133905873,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "bias",
+            "calculated": 10.466446035547827,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "monthly_total_mae",
+            "calculated": 320.9710117568,
+            "original_match": true,
+            "regenerated_match": true
+        },
+        {
+            "model": "LSTM",
+            "metric": "monthly_total_rmse",
+            "calculated": 348.95458035937776,
+            "original_match": true,
+            "regenerated_match": true
+        }
+    ],
+    "model_reselected": false,
+    "qa_status": "PASS"
+}

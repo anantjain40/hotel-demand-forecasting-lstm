@@ -1,0 +1,6 @@
+year,total_bookings,average_daily,days,expected_calendar_days,complete_year,full_year_yoy_growth_pct
+2022,5182,84.950820,61,365,False,
+2023,29166,79.906849,365,365,True,
+2024,31809,86.909836,366,366,True,9.061921
+2025,34832,95.430137,365,365,True,9.503600
+2026,12797,106.641667,120,365,False,

@@ -1,0 +1,8 @@
+model,order,seasonal_order,priority,reason
+ARIMA,"[1, 1, 0]",,Primary,Simple first-differenced AR benchmark
+ARIMA,"[0, 1, 1]",,Primary,Negative short-lag ACF after differencing
+ARIMA,"[1, 1, 1]",,Primary,Mixed short-lag AR and MA relationships
+SARIMA,"[1, 0, 0]","[0, 1, 1, 7]",Primary,Positive short-lag dependence and negative seasonal ACF at lag 7
+SARIMA,"[2, 0, 0]","[0, 1, 1, 7]",Primary,Investigate the remaining lag-2 partial autocorrelation
+SARIMA,"[0, 0, 1]","[0, 1, 1, 7]",Primary,Compare a non-seasonal MA term with seasonal MA structure
+SARIMA,"[0, 1, 1]","[1, 0, 0, 7]",Alternative,Investigate seasonal AR without seasonal differencing

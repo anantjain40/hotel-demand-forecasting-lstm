@@ -1,0 +1,5 @@
+scenario,demand_factor,monthly_bookings,productive_staff_hours,agent_shifts,paid_staff_hours,total_capacity,unused_capacity,illustrative_roster_cost_inr,high_demand_days,overloaded_base_roster_days,base_roster_shortfall_bookings,maximum_daily_agent_shifts,bookings_change_vs_base,workload_change_vs_base_hours,agent_shift_change_vs_base,roster_cost_change_vs_base_inr,capacity_utilization_pct
+Low demand,0.9,3088.37039115,308.837039115,64,512,3840,751.629608851,153600,4,0,0,3,-343.152265683,-34.3152265683,-9,-21600,80.4263122695
+Base forecast,1,3431.52265683,343.152265683,73,584,4380,948.477343168,175200,13,0,0,3,0,0,0,0,78.3452661377
+High demand,1.1,3774.67492252,377.467492252,77,616,4620,845.325077485,184800,21,4,1.56508114,3,343.152265683,34.3152265683,4,9600,81.7029204008
+Stress demand,1.2,4117.8271882,411.78271882,90,720,5400,1282.1728118,216000,30,17,85.0870781244,3,686.304531366,68.6304531366,17,40800,76.2560590407

@@ -1,0 +1,75 @@
+{
+    "analysis_scope": "training_only",
+    "dataset_sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "start_date": "2022-11-01",
+    "end_date": "2026-04-30",
+    "historical_kpis": {
+        "training_observations": 1277,
+        "total_bookings": 113786,
+        "average_daily_bookings": 89.1042,
+        "median_daily_bookings": 89.0,
+        "minimum_daily_bookings": 25,
+        "maximum_daily_bookings": 157,
+        "standard_deviation": 20.3587,
+        "coefficient_of_variation_pct": 22.8482,
+        "lowest_demand_date": "2024-05-13",
+        "highest_demand_date": "2025-12-27",
+        "high_demand_p90_threshold": 116.0,
+        "high_demand_days": 129,
+        "high_demand_day_share_pct": 10.1018,
+        "bookings_on_high_demand_days": 16296,
+        "high_demand_volume_share_pct": 14.3216
+    },
+    "monthly_findings": {
+        "highest_volume_month": "2025-12-01",
+        "highest_month_bookings": 3387,
+        "lowest_volume_month": "2023-06-01",
+        "lowest_month_bookings": 1898,
+        "latest_month_bookings": 3184,
+        "latest_month_mom_growth_pct": -5.322628605411839,
+        "latest_month_yoy_growth_pct": 19.789315274642583
+    },
+    "year_to_date_comparison": {
+        "period": "January-April",
+        "2025_bookings": 11496,
+        "2026_bookings": 12797,
+        "growth_pct": 11.316979819067502
+    },
+    "calendar_findings": {
+        "highest_average_weekday": "Saturday",
+        "lowest_average_weekday": "Monday",
+        "weekday_average": 82.89375684556407,
+        "weekend_average": 104.68131868131869,
+        "weekend_uplift_pct": 26.283718659712964,
+        "highest_average_calendar_month": "December",
+        "lowest_average_calendar_month": "June"
+    },
+    "high_demand_definition": "Daily bookings >= training-period 90th percentile",
+    "figures": [
+        "01_historical_booking_demand.png",
+        "02_weekly_monthly_demand_patterns.png"
+    ],
+    "checks": {
+        "Frozen dataset unchanged": true,
+        "Training history only": true,
+        "All 1277 training observations included": true,
+        "Total bookings reconciliation": true,
+        "Monthly totals reconcile": true,
+        "Monthly observations reconcile": true,
+        "All 42 historical months complete": true,
+        "Yearly totals reconcile": true,
+        "Weekday totals reconcile": true,
+        "Weekday observations reconcile": true,
+        "Weekday-weekend totals reconcile": true,
+        "Calendar month totals reconcile": true,
+        "High-demand dates reconcile": true,
+        "Partial years excluded from full-year YoY": true,
+        "First figure saved": true,
+        "Second figure saved": true,
+        "All supporting tables saved": true
+    },
+    "total_checks": 17,
+    "passed_checks": 17,
+    "failed_checks": 0,
+    "qa_status": "PASS"
+}

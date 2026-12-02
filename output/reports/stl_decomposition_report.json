@@ -1,0 +1,81 @@
+{
+    "analysis_scope": "training_only",
+    "dataset_sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "observations": 1277,
+    "start_date": "2022-11-01",
+    "end_date": "2026-04-30",
+    "methodology": {
+        "method": "STL",
+        "period": 7,
+        "robust": true,
+        "structure": "additive",
+        "lags_demonstrated": [
+            1,
+            7,
+            14,
+            28
+        ],
+        "rolling_windows": [
+            7,
+            28
+        ],
+        "components_used_as_model_features": false
+    },
+    "trend": {
+        "initial_28_day_average": 80.28140293469174,
+        "latest_28_day_average": 108.48407132542043,
+        "relative_change_pct": 35.12976525045449,
+        "strength": 0.6466367169657417
+    },
+    "seasonality": {
+        "weekly_strength": 0.6365489370088113,
+        "strongest_weekday": "Saturday",
+        "weakest_weekday": "Monday",
+        "average_effects": {
+            "Monday": -13.127726952700554,
+            "Tuesday": -10.376632744574762,
+            "Wednesday": -7.7627489457466705,
+            "Thursday": -5.789882078685769,
+            "Friday": 6.8134457942197955,
+            "Saturday": 17.995366803169027,
+            "Sunday": 12.170361944691095
+        }
+    },
+    "residuals": {
+        "mean": 0.25588144922769657,
+        "std": 9.526910950067858,
+        "variance": 90.76203225052285,
+        "max_absolute_residual": 57.55067867225115,
+        "max_absolute_residual_date": "2025-03-07"
+    },
+    "maximum_reconstruction_error": 1.4210854715202004e-14,
+    "figure": "03_time_series_decomposition.png",
+    "limitations": [
+        "Weekly STL does not explicitly isolate annual seasonality.",
+        "Trend changes may include slower seasonal movements.",
+        "Residuals have not been established as white noise.",
+        "Retrospective STL components are not forecasting features."
+    ],
+    "checks": {
+        "Frozen dataset unchanged": true,
+        "Previous EDA passed": true,
+        "Training scope preserved": true,
+        "Lag 1 alignment": true,
+        "Lag 7 alignment": true,
+        "Lag 14 alignment": true,
+        "Lag 28 alignment": true,
+        "Seven-day past mean alignment": true,
+        "Twenty-eight-day past mean alignment": true,
+        "Expected initial unavailable lag values": true,
+        "STL components contain finite values": true,
+        "Additive decomposition reconstructs observations": true,
+        "Component strengths within valid range": true,
+        "Seven weekdays represented": true,
+        "Figure 03 saved": true,
+        "All supporting tables saved": true
+    },
+    "total_checks": 16,
+    "passed_checks": 16,
+    "failed_checks": 0,
+    "qa_status": "PASS"
+}

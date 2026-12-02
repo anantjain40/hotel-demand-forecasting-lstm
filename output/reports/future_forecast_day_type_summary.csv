@@ -1,0 +1,3 @@
+day_type,days,total_bookings,average_daily,maximum_daily,high_demand_days
+Weekday,21,2251.54042782,107.216210849,120.158632346,4
+Weekend,9,1179.98222901,131.109136557,135.234366596,9

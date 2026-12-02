@@ -1,0 +1,60 @@
+{
+    "dataset_sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "partitions": [
+        {
+            "partition": "Training",
+            "start_date": "2022-11-01",
+            "end_date": "2026-04-30",
+            "observations": 1277,
+            "share_pct": 87.4059
+        },
+        {
+            "partition": "Validation",
+            "start_date": "2026-05-01",
+            "end_date": "2026-07-31",
+            "observations": 92,
+            "share_pct": 6.2971
+        },
+        {
+            "partition": "Test",
+            "start_date": "2026-08-01",
+            "end_date": "2026-10-31",
+            "observations": 92,
+            "share_pct": 6.2971
+        }
+    ],
+    "forecast_origin": "2026-10-31",
+    "forecast_start": "2026-11-01",
+    "forecast_end": "2026-11-30",
+    "forecast_horizon": 30,
+    "split_method": "chronological",
+    "random_shuffle": false,
+    "model_development_eda_scope": "training_only",
+    "test_model_selection_allowed": false,
+    "checks": {
+        "Previous audit passed": true,
+        "All 1461 observations retained": true,
+        "DatetimeIndex established": true,
+        "Unique chronological dates": true,
+        "Complete daily calendar": true,
+        "Daily frequency established": true,
+        "No missing booking values": true,
+        "Integer nonnegative bookings": true,
+        "Original booking values preserved": true,
+        "Training observations = 1277": true,
+        "Validation observations = 92": true,
+        "Test observations = 92": true,
+        "Training and validation do not overlap": true,
+        "Validation and test do not overlap": true,
+        "Train-validation boundary continuous": true,
+        "Validation-test boundary continuous": true,
+        "Partitions reconstruct original series": true,
+        "Source dataset fingerprint verified": true,
+        "Future dates exclude historical observations": true,
+        "Future horizon contains 30 days": true
+    },
+    "total_checks": 20,
+    "passed_checks": 20,
+    "failed_checks": 0,
+    "qa_status": "PASS"
+}

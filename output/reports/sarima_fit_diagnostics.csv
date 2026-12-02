@@ -1,0 +1,25 @@
+candidate,p,d,q,P,D,Q,s,forecast_origin,history_observations,forecast_horizon,converged,log_likelihood,aic,bic,estimated_parameters,effective_nobs,negative_forecasts_clipped,fit_warnings,runtime_seconds
+"SARIMA(1,0,0)(0,1,1,7)",1,0,0,0,1,1,7,2026-04-30,1277,31,True,-5034.60574399,10075.211488,10090.6518045,3,1270,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.380781600019
+"SARIMA(1,0,0)(0,1,1,7)",1,0,0,0,1,1,7,2026-05-31,1308,30,True,-5161.77580265,10329.5516053,10345.0642707,3,1301,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.385300500086
+"SARIMA(1,0,0)(0,1,1,7)",1,0,0,0,1,1,7,2026-06-30,1338,31,True,-5280.47337985,10566.9467597,10582.5278172,3,1331,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.395790199982
+"SARIMA(2,0,0)(0,1,1,7)",2,0,0,0,1,1,7,2026-04-30,1277,31,True,-5021.14273919,10050.2854784,10070.8725671,4,1270,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.734911200008
+"SARIMA(2,0,0)(0,1,1,7)",2,0,0,0,1,1,7,2026-05-31,1308,30,True,-5147.75413836,10303.5082767,10324.1918306,4,1301,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.871523100068
+"SARIMA(2,0,0)(0,1,1,7)",2,0,0,0,1,1,7,2026-06-30,1338,31,True,-5265.1205588,10538.2411176,10559.0158609,4,1331,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.904719399987
+"SARIMA(0,0,1)(0,1,1,7)",0,0,1,0,1,1,7,2026-04-30,1277,31,True,-5046.41934181,10098.8386836,10114.2790002,3,1270,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.333512100042
+"SARIMA(0,0,1)(0,1,1,7)",0,0,1,0,1,1,7,2026-05-31,1308,30,True,-5174.93029815,10355.8605963,10371.3732617,3,1301,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.385114500066
+"SARIMA(0,0,1)(0,1,1,7)",0,0,1,0,1,1,7,2026-06-30,1338,31,True,-5293.77216088,10593.5443218,10609.1253792,3,1331,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.39845410001
+"SARIMA(0,1,1)(1,0,0,7)",0,1,1,1,0,0,7,2026-04-30,1277,31,True,-5224.93432427,10455.8686485,10471.3231049,3,1276,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.205932399957
+"SARIMA(0,1,1)(1,0,0,7)",0,1,1,1,0,0,7,2026-05-31,1308,30,True,-5353.4791988,10712.9583976,10728.4848667,3,1307,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.22223319998
+"SARIMA(0,1,1)(1,0,0,7)",0,1,1,1,0,0,7,2026-06-30,1338,31,True,-5475.87443093,10957.7488619,10973.3434126,3,1337,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.202023299993

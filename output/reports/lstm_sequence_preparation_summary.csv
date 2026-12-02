@@ -1,0 +1,4 @@
+forecast_origin,history_observations,core_start,core_end,core_observations,inner_start,inner_end,inner_observations,training_sequences,inner_sequences,refit_sequences,tune_scaler_min,tune_scaler_max,refit_scaler_min,refit_scaler_max,inner_scaled_min,inner_scaled_max,inner_outside_training_range
+2026-04-30,1277,2022-11-01,2026-03-05,1221,2026-03-06,2026-04-30,56,1193,56,1249,25,157,25,157,0.446969697,0.8712121212,0
+2026-05-31,1308,2022-11-01,2026-04-05,1252,2026-04-06,2026-05-31,56,1224,56,1280,25,157,25,157,0.303030303,0.8787878788,0
+2026-06-30,1338,2022-11-01,2026-05-05,1282,2026-05-06,2026-06-30,56,1254,56,1310,25,157,25,157,0.2045454545,0.8560606061,0

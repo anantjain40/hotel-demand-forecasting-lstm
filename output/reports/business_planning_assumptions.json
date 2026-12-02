@@ -1,0 +1,24 @@
+{
+    "assumption_based": true,
+    "minutes_per_booking": 6.0,
+    "paid_shift_hours": 8.0,
+    "productive_share": 0.75,
+    "hourly_labour_cost_inr": 300.0,
+    "productive_hours_per_shift": 6.0,
+    "bookings_per_agent_shift": 60.0,
+    "scenario_factors": {
+        "Low demand": 0.9,
+        "Base forecast": 1.0,
+        "High demand": 1.1,
+        "Stress demand": 1.2
+    },
+    "staffing_policy": "Round daily required agent-shifts upward",
+    "limitations": [
+        "No actual staffing or productivity data",
+        "No actual salary or operating cost data",
+        "No intraday arrival patterns",
+        "No minimum coverage or shift scheduling constraints",
+        "No occupancy or revenue estimation",
+        "Scenario factors are not statistical prediction intervals"
+    ]
+}

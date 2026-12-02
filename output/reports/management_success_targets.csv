@@ -1,0 +1,8 @@
+kpi,current_test_result,proposed_target,frequency
+Daily MAE,12.9579328549,<= 12 bookings/day,Weekly
+WAPE,11.750910031,<= 10%,Weekly
+Absolute bias percentage,9.44840709864,<= 5%,Weekly
+Monthly total MAE,319.513633386,<= 275 bookings,Monthly
+Peak recall,50,>= 70%,Monthly
+Peak precision,77.2727272727,>= 70%,Monthly
+Prediction interval coverage,89.1304347826,>= 90% initially,Monthly

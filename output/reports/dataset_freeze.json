@@ -1,0 +1,25 @@
+{
+    "dataset": "hotel_bookings_daily.csv",
+    "source_type": "synthetic",
+    "sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "source_rows": 1461,
+    "analytical_rows": 1461,
+    "start_date": "2022-11-01",
+    "end_date": "2026-10-31",
+    "frequency": "D",
+    "target": "bookings",
+    "target_dtype": "int64",
+    "target_definition": "New hotel reservations received per calendar date",
+    "rows_removed": 0,
+    "values_imputed": 0,
+    "booking_values_corrected": 0,
+    "outliers_removed": 0,
+    "standardization": [
+        "Parse date column",
+        "Validate integer booking counts",
+        "Sort chronologically",
+        "Set DatetimeIndex",
+        "Assign daily frequency"
+    ],
+    "freeze_status": "FROZEN"
+}

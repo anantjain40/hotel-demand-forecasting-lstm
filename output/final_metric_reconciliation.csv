@@ -1,0 +1,49 @@
+partition,model,metric,calculated,saved,passed
+validation,ARIMA,mae,15.9551535632,15.9551535632,True
+validation,ARIMA,rmse,19.2325187414,19.2325187414,True
+validation,ARIMA,mape_pct,19.1454899646,19.1454899646,True
+validation,ARIMA,wape_pct,17.5331357837,17.5331357837,True
+validation,ARIMA,bias,5.75856956168,5.75856956168,True
+validation,ARIMA,monthly_total_mae,219.255866455,219.255866455,True
+validation,LSTM,mae,15.1870037719,15.1870037719,True
+validation,LSTM,rmse,18.1446866473,18.1446866473,True
+validation,LSTM,mape_pct,18.6702637796,18.6702637796,True
+validation,LSTM,wape_pct,16.6890151339,16.6890151339,True
+validation,LSTM,bias,10.4664460355,10.4664460355,True
+validation,LSTM,monthly_total_mae,320.971011757,320.971011757,True
+validation,SARIMA,mae,11.7727987389,11.7727987389,True
+validation,SARIMA,rmse,14.7727847476,14.7727847476,True
+validation,SARIMA,mape_pct,14.1792599369,14.1792599369,True
+validation,SARIMA,wape_pct,12.9371414713,12.9371414713,True
+validation,SARIMA,bias,7.68179078054,7.68179078054,True
+validation,SARIMA,monthly_total_mae,241.885081611,241.885081611,True
+validation,Seasonal Naive,mae,12.6195652174,12.6195652174,True
+validation,Seasonal Naive,rmse,16.7432660052,16.7432660052,True
+validation,Seasonal Naive,mape_pct,14.5145146958,14.5145146958,True
+validation,Seasonal Naive,wape_pct,13.867654085,13.867654085,True
+validation,Seasonal Naive,bias,5.09782608696,5.09782608696,True
+validation,Seasonal Naive,monthly_total_mae,214.333333333,214.333333333,True
+test,ARIMA,mae,15.7414550222,15.7414550222,True
+test,ARIMA,rmse,19.7495614439,19.7495614439,True
+test,ARIMA,mape_pct,13.621810148,13.6218101479,True
+test,ARIMA,wape_pct,14.2751489605,14.2751489605,True
+test,ARIMA,bias,-9.4254486912,-9.42544869119,True
+test,ARIMA,monthly_total_mae,289.047093197,289.047093196,True
+test,LSTM,mae,12.9650471612,12.9650471612,True
+test,LSTM,rmse,15.9421668867,15.9421668867,True
+test,LSTM,mape_pct,11.469396248,11.4693962479,True
+test,LSTM,wape_pct,11.7573616445,11.7573616445,True
+test,LSTM,bias,-8.2245933271,-8.2245933271,True
+test,LSTM,monthly_total_mae,252.220862031,252.220862031,True
+test,SARIMA,mae,12.9579328548,12.9579328549,True
+test,SARIMA,rmse,15.6809870027,15.6809870027,True
+test,SARIMA,mape_pct,11.4085869926,11.4085869927,True
+test,SARIMA,wape_pct,11.750910031,11.750910031,True
+test,SARIMA,bias,-10.4189228277,-10.4189228278,True
+test,SARIMA,monthly_total_mae,319.513633382,319.513633386,True
+test,Seasonal Naive,mae,13.75,13.75,True
+test,Seasonal Naive,rmse,17.4427635425,17.4427635425,True
+test,Seasonal Naive,mape_pct,12.3190568579,12.3190568579,True
+test,Seasonal Naive,wape_pct,12.4691966486,12.4691966486,True
+test,Seasonal Naive,bias,-7.6847826087,-7.6847826087,True
+test,Seasonal Naive,monthly_total_mae,274.333333333,274.333333333,True

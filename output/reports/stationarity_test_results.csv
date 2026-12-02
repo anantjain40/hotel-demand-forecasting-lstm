@@ -1,0 +1,19 @@
+series,regression,observations,alpha,adf_statistic,adf_pvalue,adf_lags,adf_effective_nobs,adf_critical_1pct,adf_critical_5pct,adf_critical_10pct,adf_reject_unit_root,kpss_statistic,kpss_pvalue_returned,kpss_p_relation,kpss_lags,kpss_critical_1pct,kpss_critical_5pct,kpss_critical_10pct,kpss_reject_stationarity,kpss_interpolation_warning,joint_interpretation
+Original,c,1277,0.05,-1.91642490424,0.324374204002,22,1254,-3.43557546769,-2.86384757724,-2.56799858057,False,3.80626761875,0.01,<,14,0.739,0.463,0.347,True,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is smaller than the p-value returned.
+",Consistent with non-stationarity
+First difference,c,1276,0.05,-11.5124928741,4.22660504935e-21,21,1254,-3.43557546769,-2.86384757724,-2.56799858057,True,0.0233462389832,0.1,>,66,0.739,0.463,0.347,False,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+",Consistent with stationarity
+Seasonal difference,c,1270,0.05,-10.7257265157,3.06908671738e-19,21,1248,-3.43560064208,-2.86385868456,-2.56800449583,True,0.0219255557561,0.1,>,8,0.739,0.463,0.347,False,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+",Consistent with stationarity
+Combined difference,c,1269,0.05,-14.5800179758,4.48420995259e-27,23,1245,-3.43561332046,-2.86386427842,-2.56800747488,True,0.0206764436799,0.1,>,46,0.739,0.463,0.347,False,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+",Consistent with stationarity
+Second-order difference,c,1275,0.05,-16.7891974976,1.2460021798e-29,23,1251,-3.43558802464,-2.86385311757,-2.5680015311,True,0.0303966169343,0.1,>,70,0.739,0.463,0.347,False,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+",Consistent with stationarity
+Original,ct,1277,0.05,-2.94791841348,0.14722858111,22,1254,-3.96600752406,-3.41399688564,-3.12911438933,False,0.426915573604,0.01,<,7,0.216,0.146,0.119,True,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is smaller than the p-value returned.
+",Consistent with non-stationarity

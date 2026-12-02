@@ -1,0 +1,357 @@
+{
+    "analysis_scope": "training_only",
+    "dataset_sha256": "dba04dc37027443bb2f69aabddddd5e3b1a31a8069c10081458606e4573dcef6",
+    "training_observations": 1277,
+    "methodology": {
+        "maximum_lag": 28,
+        "seasonal_period": 7,
+        "alpha": 0.05,
+        "acf_method": "FFT, unadjusted",
+        "acf_confidence_intervals": "Bartlett",
+        "pacf_method": "Yule-Walker unadjusted",
+        "confidence_flags": "Pointwise exploratory"
+    },
+    "weekly_autocorrelation_summary": [
+        {
+            "transformation": "Original",
+            "acf_lag_1": 0.551982102267452,
+            "acf_lag_7": 0.6721555441375573,
+            "acf_lag_14": 0.6376246184527812,
+            "acf_lag_21": 0.647132301227977,
+            "acf_lag_28": 0.6289727249921896,
+            "pacf_lag_1": 0.5519821022674519,
+            "pacf_lag_7": 0.4320778460181206,
+            "pacf_lag_14": 0.20913010849524857,
+            "pacf_lag_21": 0.20887662757125233,
+            "pacf_lag_28": 0.12530345796296816
+        },
+        {
+            "transformation": "First difference",
+            "acf_lag_1": -0.18864949942578127,
+            "acf_lag_7": 0.4132300443151088,
+            "acf_lag_14": 0.36082281946735395,
+            "acf_lag_21": 0.41586256912393704,
+            "acf_lag_28": 0.38141958932322956,
+            "pacf_lag_1": -0.18864949942578127,
+            "pacf_lag_7": -0.026712110387768353,
+            "pacf_lag_14": -0.008435466601187566,
+            "pacf_lag_21": 0.042043668001002524,
+            "pacf_lag_28": 0.01564600846251605
+        },
+        {
+            "transformation": "Seasonal difference",
+            "acf_lag_1": 0.186786884728649,
+            "acf_lag_7": -0.44948252828316804,
+            "acf_lag_14": -0.0712545355868571,
+            "acf_lag_21": 0.04898082116273901,
+            "acf_lag_28": 0.010108361285757532,
+            "pacf_lag_1": 0.18678688472864893,
+            "pacf_lag_7": -0.42901378715074157,
+            "pacf_lag_14": -0.33615474327686945,
+            "pacf_lag_21": -0.2059538061853224,
+            "pacf_lag_28": -0.1428539189662466
+        },
+        {
+            "transformation": "Combined difference",
+            "acf_lag_1": -0.44460250711657556,
+            "acf_lag_7": -0.4544854529720195,
+            "acf_lag_14": -0.09183254295609326,
+            "acf_lag_21": 0.0786579962543064,
+            "acf_lag_28": -0.019419143024333084,
+            "pacf_lag_1": -0.4446025071165756,
+            "pacf_lag_7": -0.3608178629278079,
+            "pacf_lag_14": -0.25087437244024946,
+            "pacf_lag_21": -0.16097897177727805,
+            "pacf_lag_28": -0.1159185769193306
+        }
+    ],
+    "flagged_lags": {
+        "Original": {
+            "acf_lags": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                19,
+                20,
+                21,
+                22,
+                23,
+                26,
+                27,
+                28
+            ],
+            "pacf_lags": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                9,
+                13,
+                14,
+                16,
+                18,
+                20,
+                21,
+                27,
+                28
+            ]
+        },
+        "First difference": {
+            "acf_lags": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                21,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+            ],
+            "pacf_lags": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                11,
+                12,
+                13,
+                15,
+                17,
+                19,
+                20,
+                26,
+                27
+            ]
+        },
+        "Seasonal difference": {
+            "acf_lags": [
+                1,
+                2,
+                6,
+                7,
+                14
+            ],
+            "pacf_lags": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8,
+                11,
+                13,
+                14,
+                15,
+                20,
+                21,
+                22,
+                25,
+                28
+            ]
+        },
+        "Combined difference": {
+            "acf_lags": [
+                1,
+                3,
+                4,
+                6,
+                7,
+                8,
+                14
+            ],
+            "pacf_lags": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                27,
+                28
+            ]
+        }
+    },
+    "preliminary_model_candidates": [
+        {
+            "model": "ARIMA",
+            "order": [
+                1,
+                1,
+                0
+            ],
+            "seasonal_order": null,
+            "priority": "Primary",
+            "reason": "Simple first-differenced AR benchmark"
+        },
+        {
+            "model": "ARIMA",
+            "order": [
+                0,
+                1,
+                1
+            ],
+            "seasonal_order": null,
+            "priority": "Primary",
+            "reason": "Negative short-lag ACF after differencing"
+        },
+        {
+            "model": "ARIMA",
+            "order": [
+                1,
+                1,
+                1
+            ],
+            "seasonal_order": null,
+            "priority": "Primary",
+            "reason": "Mixed short-lag AR and MA relationships"
+        },
+        {
+            "model": "SARIMA",
+            "order": [
+                1,
+                0,
+                0
+            ],
+            "seasonal_order": [
+                0,
+                1,
+                1,
+                7
+            ],
+            "priority": "Primary",
+            "reason": "Positive short-lag dependence and negative seasonal ACF at lag 7"
+        },
+        {
+            "model": "SARIMA",
+            "order": [
+                2,
+                0,
+                0
+            ],
+            "seasonal_order": [
+                0,
+                1,
+                1,
+                7
+            ],
+            "priority": "Primary",
+            "reason": "Investigate the remaining lag-2 partial autocorrelation"
+        },
+        {
+            "model": "SARIMA",
+            "order": [
+                0,
+                0,
+                1
+            ],
+            "seasonal_order": [
+                0,
+                1,
+                1,
+                7
+            ],
+            "priority": "Primary",
+            "reason": "Compare a non-seasonal MA term with seasonal MA structure"
+        },
+        {
+            "model": "SARIMA",
+            "order": [
+                0,
+                1,
+                1
+            ],
+            "seasonal_order": [
+                1,
+                0,
+                0,
+                7
+            ],
+            "priority": "Alternative",
+            "reason": "Investigate seasonal AR without seasonal differencing"
+        }
+    ],
+    "models_fitted": 0,
+    "final_model_selected": false,
+    "figure": "04b_acf_pacf_diagnostics.png",
+    "limitations": [
+        "Raw-series correlations may reflect non-stationarity.",
+        "ACF and PACF do not establish causation.",
+        "Confidence flags are not adjusted for multiple comparisons.",
+        "Candidate orders are heuristic, not final selections.",
+        "Out-of-sample validation remains necessary."
+    ],
+    "checks": {
+        "Frozen dataset unchanged": true,
+        "Previous partition QA passed": true,
+        "Previous stationarity QA passed": true,
+        "Training history restored correctly": true,
+        "Four diagnostic transformations": true,
+        "Transformation lengths correct": true,
+        "29 coefficients per transformation": true,
+        "All 116 diagnostic rows present": true,
+        "Lag zero ACF equals one": true,
+        "Lag zero PACF equals one": true,
+        "Lag one ACF and PACF agree": true,
+        "All diagnostic coefficients finite": true,
+        "Correlation coefficients within valid range": true,
+        "Confidence intervals ordered correctly": true,
+        "Seasonal lags identified correctly": true,
+        "Preliminary model candidates documented": true,
+        "Supporting diagnostic figure saved": true,
+        "All three supporting tables saved": true
+    },
+    "total_checks": 18,
+    "passed_checks": 18,
+    "failed_checks": 0,
+    "qa_status": "PASS"
+}

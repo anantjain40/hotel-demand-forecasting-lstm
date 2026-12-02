@@ -1,0 +1,4 @@
+forecast_origin,history_observations,core_observations,inner_observations,training_sequences,refit_sequences,tuning_epochs_run,best_epoch,refit_epochs_run,best_inner_val_mse,restored_inner_val_mse,final_refit_training_mse,trainable_parameters,tuning_weights_changed,refit_weights_changed
+2026-07-31,1369,1313,56,1285,1341,7,1,1,0.0150011405349,0.0150011405349,0.0465925633907,4385,True,True
+2026-08-31,1400,1344,56,1316,1372,40,40,40,0.00668532168493,0.00668532168493,0.00934126321226,4385,True,True
+2026-09-30,1430,1374,56,1346,1402,40,40,40,0.007942000404,0.007942000404,0.00911838375032,4385,True,True

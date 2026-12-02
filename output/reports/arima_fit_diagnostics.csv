@@ -1,0 +1,19 @@
+candidate,p,d,q,forecast_origin,history_observations,forecast_horizon,converged,log_likelihood,aic,bic,estimated_parameters,effective_nobs,negative_forecasts_clipped,fit_warnings,runtime_seconds
+"ARIMA(1,1,0)",1,1,0,2026-04-30,1277,31,True,-5561.89502757,11127.7900551,11138.0930261,2,1276,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.108777299989
+"ARIMA(1,1,0)",1,1,0,2026-05-31,1308,30,True,-5698.82569661,11401.6513932,11412.0023726,2,1307,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.046699999948
+"ARIMA(1,1,0)",1,1,0,2026-06-30,1338,31,True,-5832.50022394,11669.0004479,11679.396815,2,1337,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.0538409999572
+"ARIMA(0,1,1)",0,1,1,2026-04-30,1277,31,True,-5426.66253337,10857.3250667,10867.6280377,2,1276,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.0895391000668
+"ARIMA(0,1,1)",0,1,1,2026-05-31,1308,30,True,-5565.06355377,11134.1271075,11144.478087,2,1307,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.0876872999361
+"ARIMA(0,1,1)",0,1,1,2026-06-30,1338,31,True,-5695.65262248,11395.305245,11405.7016121,2,1337,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).",0.0899476999184
+"ARIMA(1,1,1)",1,1,1,2026-04-30,1277,31,True,-5355.42829802,10716.856596,10732.3110524,3,1276,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Non-invertible starting MA parameters found. Using zeros as starting parameters.",0.286952099996
+"ARIMA(1,1,1)",1,1,1,2026-05-31,1308,30,True,-5489.05778291,10984.1155658,10999.642035,3,1307,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Non-stationary starting autoregressive parameters found. Using zeros as starting parameters. | Non-invertible starting MA parameters found. Using zeros as starting parameters.",0.196437399951
+"ARIMA(1,1,1)",1,1,1,2026-06-30,1338,31,True,-5618.37872706,11242.7574541,11258.3520049,3,1337,0,"Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed). | Non-invertible starting MA parameters found. Using zeros as starting parameters.",0.518395900028

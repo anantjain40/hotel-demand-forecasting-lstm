@@ -1,0 +1,7 @@
+priority,issue,evidence,recommended_action,proposed_owner,proposed_timeline,success_indicator
+1,Systematic underforecasting,958.54 net bookings underforecast; 76/92 test days underestimated.,Review capacity weekly and maintain flexible contingency resources.,Operations Manager,Before planning cycle; weekly review,Absolute forecast bias <= 5%
+2,Missed high-demand days,Peak recall 50.00%; 17 missed peaks.,Review Friday-Sunday coverage and investigate alternative peak alerts.,Reservations Manager,Before peak periods,Peak recall >= 70%; precision >= 70%
+3,Concentrated workload,13 dates represent 48.39% of forecast demand.,Prioritize booking-support coverage and confirm real employee productivity.,Reservations Manager,Before each monthly roster,Reservation backlog and response SLA
+4,Interval undercoverage,Observed coverage 89.13%; 10 upper-bound misses.,Monitor coverage and investigate recalibration using new validation data.,Analytics Lead,Monthly,Coverage >= 90% initially; monitor interval width
+5,Daily versus monthly accuracy,SARIMA daily MAE 12.9579; LSTM monthly MAE 252.22.,Retain frozen SARIMA selection and monitor LSTM and Seasonal Naive challengers.,Business Analytics Team,Monthly,MAE <= 12; monthly total MAE <= 275
+6,Unobserved external demand drivers,Synthetic univariate data and remaining residual serial dependence.,"Collect verified events, promotions, holidays and channel-level demand data.",Revenue Management Team,Within 30 days of adoption,Completeness of candidate demand-driver data

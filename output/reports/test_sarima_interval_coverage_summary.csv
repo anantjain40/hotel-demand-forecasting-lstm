@@ -1,0 +1,5 @@
+period,observations,covered,above_upper,below_lower,nominal_coverage_pct,observed_coverage_pct,mean_interval_width
+2026-08,31,29,2,0,95,93.5483870968,53.8679851651
+2026-09,30,24,6,0,95,80,53.6775121678
+2026-10,31,29,2,0,95,93.5483870968,54.1554028605
+Overall,92,82,10,0,95,89.1304347826,53.9027216721
